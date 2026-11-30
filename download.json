@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "channel": "stable",
-  "pubDate": "2026-11-27",
-  "releaseUrl": "https://github.com/SmartAly/starry-updates/releases/tag/v1.12.0",
+  "pubDate": "2026-11-30",
+  "releaseUrl": "https://github.com/SmartAly/starry-updates/releases/tag/v1.13.0",
   "format": "dmg",
   "platforms": [
     {
@@ -10,11 +10,11 @@
       "os": "macOS",
       "arch": "aarch64",
       "ext": "DMG",
-      "file": "Starry_1.12.0_aarch64.dmg",
-      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.12.0/Starry_1.12.0_aarch64.dmg",
+      "file": "Starry_1.13.0_aarch64.dmg",
+      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.13.0/Starry_1.13.0_aarch64.dmg",
       "mirrors": [],
-      "sizeBytes": 87527391,
-      "sha256": "047bfe100987a7e7a3015f9c94f18e5a712e8c3e8dda08ce6f987f0922823cab",
+      "sizeBytes": 87595046,
+      "sha256": "625a80e175df2f2e241bbed89209b5762f2865982797da3170923cc8048487df",
       "recommended": true
     },
     {
@@ -22,11 +22,11 @@
       "os": "macOS",
       "arch": "x64",
       "ext": "DMG",
-      "file": "Starry_1.12.0_x64.dmg",
-      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.12.0/Starry_1.12.0_x64.dmg",
+      "file": "Starry_1.13.0_x64.dmg",
+      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.13.0/Starry_1.13.0_x64.dmg",
       "mirrors": [],
-      "sizeBytes": 91276847,
-      "sha256": "59514e29e5f0aaeaaf5b9b59a6789158fcaf52c0df5be1ec8f7a1c2ac5749226",
+      "sizeBytes": 91312250,
+      "sha256": "3ccec5c4476ad2386344ef389bb00f812e54b016e2d1fd91483247b825887bdd",
       "recommended": false
     },
     {
@@ -34,11 +34,11 @@
       "os": "Windows",
       "arch": "x64",
       "ext": "EXE",
-      "file": "Starry_1.12.0_x64-setup.exe",
-      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.12.0/Starry_1.12.0_x64-setup.exe",
+      "file": "Starry_1.13.0_x64-setup.exe",
+      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.13.0/Starry_1.13.0_x64-setup.exe",
       "mirrors": [],
-      "sizeBytes": 83247361,
-      "sha256": "813d0eaa9a5cd23693b2393aa08cdb8264df3f6a14796b40bf546d28971eb4d1",
+      "sizeBytes": 83269289,
+      "sha256": "79b84f59820e442b7525809ff3e193b1a3f1dc34532c7bcd7fe36f49ffafad0e",
       "recommended": false
     },
     {
@@ -46,11 +46,11 @@
       "os": "Linux",
       "arch": "x64",
       "ext": "DEB",
-      "file": "Starry_1.12.0_amd64.deb",
-      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.12.0/Starry_1.12.0_amd64.deb",
+      "file": "Starry_1.13.0_amd64.deb",
+      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.13.0/Starry_1.13.0_amd64.deb",
       "mirrors": [],
-      "sizeBytes": 98336088,
-      "sha256": "db0d2e778c1e9cfab68f53469ac7b12dfe80f59ca58c365a8ea5de00775a71f7",
+      "sizeBytes": 98382702,
+      "sha256": "bd11e171213aff55d748f7d9af4dcda576d3e58ec86d261654509b1408b3c1ea",
       "recommended": false
     },
     {
@@ -58,11 +58,11 @@
       "os": "Linux",
       "arch": "x64",
       "ext": "AppImage",
-      "file": "Starry_1.12.0_amd64.AppImage",
-      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.12.0/Starry_1.12.0_amd64.AppImage",
+      "file": "Starry_1.13.0_amd64.AppImage",
+      "url": "https://github.com/SmartAly/starry-updates/releases/download/v1.13.0/Starry_1.13.0_amd64.AppImage",
       "mirrors": [],
-      "sizeBytes": 171760120,
-      "sha256": "94f0bd5519f010118f0a4c4217241e433f6d3f98ca4f49626e0c7db0665c4bd1",
+      "sizeBytes": 171805176,
+      "sha256": "8edc673f16f0e18abe5099dcd7c8ec45922f15bfd03c83cb672e443d5e36dc97",
       "recommended": false
     }
   ],
